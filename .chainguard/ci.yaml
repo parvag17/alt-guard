@@ -1,0 +1,11 @@
+version: 1
+
+environment:
+  packages:
+    - python-3.13
+
+checks:
+  altguard-accessibility:
+    script: |
+      echo "Starting AltGuard..."
+      python3 alt-guard/check.py site
