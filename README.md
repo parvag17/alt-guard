@@ -90,4 +90,4 @@ AltGuard aims to make basic web accessibility checks easier for developers by id
 
 ---
 
-**AltGuard — Building a more accessible web, one image at a time.**
+**AltGuard: Building a more accessible web, one image at a time.**
