@@ -83,9 +83,10 @@ Corrected HTML:
 
 AltGuard aims to make basic web accessibility checks easier for developers by identifying images that lack alternative text.
 
-## 👨‍💻 Author
+## 👤 Author
 
-Parv Agarwal
+* *Parv Agarwal*
+  * GitHub: [@parvag17](https://github.com/parvag17)
 
 ---
 
